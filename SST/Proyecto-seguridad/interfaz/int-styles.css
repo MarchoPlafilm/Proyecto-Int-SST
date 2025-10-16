@@ -1,0 +1,37 @@
+body {
+  background-color: #f4f4f4;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  animation: fadeIn 1s ease-in;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.logo-container {
+  text-align: center;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+  text-decoration: none;
+}
+
+.logo-container:hover {
+  transform: scale(1.05);
+}
+
+.logo-container img {
+  width: 250px;
+  max-width: 80%;
+}
+
+.logo-container p {
+  font-family: sans-serif;
+  color: #333;
+  margin-top: 1rem;
+  font-size: 1.2rem;
+}
